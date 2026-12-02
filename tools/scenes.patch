@@ -1,0 +1,46 @@
+diff --git a/tests/screenshots/scenes.json b/tests/screenshots/scenes.json
+index d562333ab..bf73d9c3a 100644
+--- a/tests/screenshots/scenes.json
++++ b/tests/screenshots/scenes.json
+@@ -145,6 +145,41 @@
+       "tolerance_reason": "Measured over four capture pairs: about one run in three, the rim of the Next Episode button (its glass edge, sampled at 3x) comes back 2 levels apart on some 1400 pixels; every other pixel stays within 1.",
+       "expect": ["next=S1E3 2011003", "clockstop: clock held at 175750 ms"],
+       "outputs": [{"file": "closeup-player.jpg", "dest": "site", "crop": [1250, 570, 640, 388], "size": "1440x873"}]
++    },
++    {
++      "name": "wp-more",
++      "state": "Watch Party mockup ground: the player's overflow menu open over Sintel, paused at 7:26.",
++      "triggers": {"play": "102", "clocksink": "", "simvideo": "", "autopause": "at=446020", "more": ""},
++      "expect": ["simvideo: first picture decoded", "autopause: Pause accepted"],
++      "outputs": [{"file": "wp-more.jpg", "size": "1920x1080"}]
++    },
++    {
++      "name": "wp-tracks",
++      "state": "Watch Party mockup ground: the player's Tracks panel (Subtitles tab) over Sintel, paused at 7:26.",
++      "triggers": {"play": "102", "clocksink": "", "simvideo": "", "autopause": "at=446020", "menu": "1"},
++      "expect": ["simvideo: first picture decoded", "autopause: Pause accepted"],
++      "outputs": [{"file": "wp-tracks.jpg", "size": "1920x1080"}]
++    },
++    {
++      "name": "wp-settings",
++      "state": "Watch Party mockup ground: the Privacy & data page of Settings, a Settings-family route.",
++      "triggers": {"settings": "privacy"},
++      "expect": ["coldopen screen=settings"],
++      "outputs": [{"file": "wp-settings.jpg", "size": "1920x1080"}]
++    },
++    {
++      "name": "wp-alert",
++      "state": "Watch Party mockup ground: the shared DecisionAlert over the Privacy & data page.",
++      "triggers": {"settings": "privacy", "alert": ""},
++      "expect": ["coldopen screen=settings"],
++      "outputs": [{"file": "wp-alert.jpg", "size": "1920x1080"}]
++    },
++    {
++      "name": "wp-home",
++      "state": "Watch Party mockup ground: Home landed with the hero pinned, no menu open.",
++      "triggers": {"heropin": "0"},
++      "expect": ["home: hero pinned at slot 0"],
++      "outputs": [{"file": "wp-home.jpg", "size": "1920x1080"}]
+     }
+   ]
+ }
