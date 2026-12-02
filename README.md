@@ -6,7 +6,8 @@ order a person meets them.
 
 Under each board is a frame of the PlxNative simulator, rendered from `b8930bbb7` against the demo library
 (`tools/scenes.patch` adds the five `wp-*` scenes). The Watch Party parts are HTML drawn over that frame. Every
-colour and size comes from `tokens.css`, which `tools/gen_tokens.py` reads out of `ui/src/theme.rs`,
+colour and type size comes from `tokens.css`, and positions follow the simulator frames. `tools/gen_tokens.py`
+reads `tokens.css` out of `ui/src/theme.rs`,
 `gfx/src/gfx/tokens.rs`, `ui/src/consts.rs`, `ui/src/decision_alert.rs`, `media/src/player/text_style.rs` and
 `screens/src/search/layout.rs`. `tokens-sources.md` gives the file and line of each value.
 
