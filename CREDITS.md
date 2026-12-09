@@ -9,6 +9,10 @@ public-domain work, listed below with the board that shows it. The rows are copi
 Changes made to them: the frames are cropped by the simulator as in the documentation screenshots,
 dimmed, blurred where noted, and overlaid with interface elements drawn for these mockups.
 
+The captures in `captures/pr3/` are frames of the PlxNative simulator running the Watch Party interface
+itself (`feat/owp-ui`, 8 December 2026), against the same demo library and a mock server: the works below
+appear in them as they do under the boards.
+
 | Used as | Source | Licence | Author / attribution | Used on |
 | --- | --- | --- | --- | --- |
 | Sintel (video) | [sintel-2048-stereo.mp4](https://archive.org/details/Sintel) | CC BY 3.0 | Blender Foundation; © copyright Blender Foundation / durian.blender.org | Boards 2-5, 11-13, 15 and 17-20: a paused frame of the film under the player. |
