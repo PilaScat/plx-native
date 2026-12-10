@@ -19,6 +19,9 @@ plyn-tv/plyn#1711 (`feat/owp-ui`, 10 December 2026), against the same demo libra
 The captures in `captures/pr3-review-2/` are the same frames after his second round on #1711 (the host's star,
 the left column under the sentence), the same day.
 
+The captures in `captures/pr3-review-3/` are the same frames after his third round on #1711 (the star in the
+icon column, no rule above Display name), the same day.
+
 | Used as | Source | Licence | Author / attribution | Used on |
 | --- | --- | --- | --- | --- |
 | Sintel (video) | [sintel-2048-stereo.mp4](https://archive.org/details/Sintel) | CC BY 3.0 | Blender Foundation; © copyright Blender Foundation / durian.blender.org | Boards 2-5, 11-13, 15 and 17-20: a paused frame of the film under the player. |
