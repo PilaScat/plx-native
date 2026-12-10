@@ -13,6 +13,9 @@ The captures in `captures/pr3/` are frames of the PlxNative simulator running th
 itself (`feat/owp-ui`, 8 December 2026), against the same demo library and a mock server: the works below
 appear in them as they do under the boards.
 
+The captures in `captures/pr3-review/` are frames of the same simulator after GLinnik21's mockups on
+plyn-tv/plyn#1711 (`feat/owp-ui`, 10 December 2026), against the same demo library and a mock server.
+
 | Used as | Source | Licence | Author / attribution | Used on |
 | --- | --- | --- | --- | --- |
 | Sintel (video) | [sintel-2048-stereo.mp4](https://archive.org/details/Sintel) | CC BY 3.0 | Blender Foundation; © copyright Blender Foundation / durian.blender.org | Boards 2-5, 11-13, 15 and 17-20: a paused frame of the film under the player. |
