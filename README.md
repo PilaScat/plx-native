@@ -4,6 +4,8 @@ Twenty 1920×1080 boards for the Watch Party UX agreed in
 [#1090](https://github.com/plxnative/plx-native/discussions/1090). Each board is one screen state, in the
 order a person meets them.
 
+The room indicator of point 3 has its own seven boards in [room-indicator/](room-indicator/README.md).
+
 Under each board is a frame of the PlxNative simulator, rendered from `b8930bbb7` against the demo library
 (`tools/scenes.patch` adds the five `wp-*` scenes). The Watch Party parts are HTML drawn over that frame. Every
 colour and type size comes from `tokens.css`, and positions follow the simulator frames. `tools/gen_tokens.py`
