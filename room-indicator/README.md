@@ -28,3 +28,11 @@ then render each `boards/*.html` with a Chromium at `--window-size=1920,1080 --f
 --screenshot`.
 
 Credits and licences are in [CREDITS.md](CREDITS.md).
+
+## The built button
+
+`sim/` holds frames of the simulator built from `36c7d08da`, the head of the PR that builds the button,
+against the demo library in a room of three: [the bar at rest, with focus on the button and with focus on the
+chip](sim/bar-states.png) (enlarged twice), [Home at rest](sim/02-room-at-rest.png),
+[Search with focus on the button](sim/06b-room-search-button-focus.png) and
+[the Watch Party page its OK opens](sim/08-room-press.png).
