@@ -36,3 +36,7 @@ against the demo library in a room of three: [the bar at rest, with focus on the
 chip](sim/bar-states.png) (enlarged twice), [Home at rest](sim/02-room-at-rest.png),
 [Search with focus on the button](sim/06b-room-search-button-focus.png) and
 [the Watch Party page its OK opens](sim/08-room-press.png).
+
+[`sim/reconnect-states.png`](sim/reconnect-states.png) is from `da5bb1584`, in a room of two on Home (enlarged
+twice): connected; the relay paused, so the room reconnects, at the top of the fade and at its floor; and back
+once the relay resumes.
